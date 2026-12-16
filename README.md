@@ -1,8 +1,8 @@
 # Hotaru for Mac
 
 > [!TIP]
-> 製品の紹介・画面・入れ方は **[Hotaru](https://github.com/Rhizobium-gits/Hotaru)** にまとめました。ここは Mac 版の配布と自動アップデートの置き場です。
-> Product page and install guide: **[Hotaru](https://github.com/Rhizobium-gits/Hotaru/blob/main/README.en.md)**. This repository hosts the Mac downloads and updates.
+> 製品の紹介・画面・入れ方は **[HOTARU: AI-management](https://github.com/Rhizobium-gits/HOTARU-AI-management)** にまとめました。ここは Mac 版の配布と自動アップデートの置き場です。
+> Product page and install guide: **[HOTARU: AI-management](https://github.com/Rhizobium-gits/HOTARU-AI-management/blob/main/README.en.md)**. This repository hosts the Mac downloads and updates.
 
 <p>
   <a href="https://github.com/Rhizobium-gits/hotaru-mac/releases"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FRhizobium-gits%2Fhotaru-mac%2Fstats%2Fstats.json&query=%24.total&label=downloads&style=for-the-badge&labelColor=0d0d10&color=2b3014" alt="downloads"></a>
